@@ -1,0 +1,14 @@
+Tidegate 2048 preview — file-level duplicate check
+
+Date: 2026-12-29 (Asia/Shanghai)
+Local commit: 1c03070b8706884ed0477253502368f1c573eef4
+Local tracked files compared: 28
+Method: git ls-files -s blob SHA-1 vs GitHub tree blob SHA-1; a match
+requires the same path and byte-identical content.
+
+clawhunt-9836-eaves-post (master, 83 blobs): 0 identical path/content files
+clawhunt-10718-voice-dashboard (main, 27 blobs): 0 identical path/content files
+
+Note: this compares file bytes only. It is not a semantic similarity judgement.
+The preview's rules, 5x5 four-gate board, copy, code, tests, and screenshots are
+independent from those two public packages.

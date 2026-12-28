@@ -30,6 +30,7 @@
 | 独立 Python 规则 oracle | 52 组向量全部一致（6 RNG / 7 局 120 步 / 20 走子 / 15 生成 / 4 每日种子） | `tools/oracle.py`；`preview-shots/oracle.txt` |
 | 浏览器端到端 | Chromium 1440 / 768 / 390 / 320 视口通过；动作、撤销、重放、分享码、每日种子、持久化、禁用存储、无外部请求 | `tools/e2e_check.py`；`preview-shots/e2e-check.txt` |
 | 跨浏览器冒烟 | Chromium / Firefox / WebKit 均通过同一初始/移动/宽度/无报错检查 | `tools/cross_browser_smoke.py`；`preview-shots/cross-browser.txt` |
+| 去重比对 | 与团队公开题包 #9836 / #10718 逐文件 Git blob 比对：0 个同路径同内容文件 | `preview-shots/cross-check.txt` |
 | 干净运行 | 零构建、零运行时依赖、无外链；直接打开 `index.html` 或静态服务即可 | `src/`、`styles.css` |
 | 截图 | 桌面与 390 / 320 手机整页 | `preview-shots/` |
 
