@@ -1,0 +1,42 @@
+{
+  "chromium": {
+    "docWidth": 1440,
+    "viewportWidth": 1440,
+    "gates": 4,
+    "cells": 25,
+    "tiles": 3,
+    "seed": "0x12345678",
+    "replayBefore": "TG1-51u7i0-",
+    "replayAfter": "TG1-51u7i0-L",
+    "moved": true,
+    "errors": []
+  },
+  "firefox": {
+    "docWidth": 1440,
+    "viewportWidth": 1440,
+    "gates": 4,
+    "cells": 25,
+    "tiles": 3,
+    "seed": "0x12345678",
+    "replayBefore": "TG1-51u7i0-",
+    "replayAfter": "TG1-51u7i0-L",
+    "moved": true,
+    "errors": []
+  },
+  "webkit": {
+    "docWidth": 1440,
+    "viewportWidth": 1440,
+    "gates": 4,
+    "cells": 25,
+    "tiles": 3,
+    "seed": "0x12345678",
+    "replayBefore": "TG1-51u7i0-",
+    "replayAfter": "TG1-51u7i0-L",
+    "moved": true,
+    "errors": []
+  }
+}
+chromium: PASS
+firefox: PASS
+webkit: PASS
+RESULT: PASS
